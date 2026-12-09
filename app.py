@@ -105,7 +105,7 @@ movies = {
         "Me Before You",
         "The Pursuit of Happyness",
         "The Shawshank Redemption",   
-        "The Green Mile”,
+        "The Green Mile",
         "The Whale",
         "The Social Network",
         "A Star Is Born",
