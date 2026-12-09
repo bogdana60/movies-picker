@@ -1,6 +1,59 @@
 import streamlit as st
 import random
 
+st.markdown("""
+<style>
+    .stApp {
+        background: linear-gradient(135deg, #100d18, #211326, #100d18);
+        color: #ffffff;
+    }
+
+    .block-container {
+        max-width: 900px;
+        padding-top: 3rem;
+    }
+
+    h1 {
+        color: #ffffff !important;
+        text-align: center;
+        font-size: 48px !important;
+        font-weight: 800 !important;
+    }
+
+    p {
+        color: #c9bdce;
+    }
+
+    div[data-baseweb="select"] > div {
+        background-color: #2b2033;
+        border: 1px solid #75445f;
+        border-radius: 12px;
+    }
+
+    .stButton > button {
+        background-color: #e5093f;
+        color: white;
+        border: none;
+        border-radius: 12px;
+        padding: 12px 25px;
+        font-weight: bold;
+        width: 100%;
+    }
+
+    .stButton > button:hover {
+        background-color: #b80732;
+        color: white;
+        border: none;
+    }
+
+    div[data-testid="stAlert"] {
+        background-color: #30213a;
+        border: 1px solid #e5093f;
+        border-radius: 12px;
+    }
+</style>
+""", unsafe_allow_html=True)
+
 st.title("Movie Picker")
 st.write("Find something to watch tonight!") 
 
