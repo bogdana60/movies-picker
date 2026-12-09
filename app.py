@@ -220,5 +220,5 @@ if st.button("PICK A MOVIE") :
 
     st.markdown(f"## {selected_movie}")
     st.caption(f" {genre}")
-    st.success(f"Your movie for tonight: {selected_movie}")
+  
         
