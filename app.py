@@ -1,58 +1,52 @@
 import streamlit as st
 import random
 
-st.markdown("""
+st.markdown(«»»
 <style>
     .stApp {
-        background: linear-gradient(135deg, #100d18, #211326, #100d18);
+        background: linear-gradient(140deg, #17182b, #29204b, #17182b);
         color: #ffffff;
     }
-
     .block-container {
-        max-width: 900px;
-        padding-top: 3rem;
-    }
-
+        max-width: 950px;
+        padding-top: 2.5rem;
+        padding-bottom: 3rem;
+}
     h1 {
         color: #ffffff !important;
         text-align: center;
-        font-size: 48px !important;
+        font-size: 46px !important;
         font-weight: 800 !important;
     }
-
-    p {
-        color: #c9bdce;
+    h2, h3 {
+        color: #ffffff !important;
     }
-
-    div[data-baseweb="select"] > div {
-        background-color: #2b2033;
-        border: 1px solid #75445f;
+    p, label {
+        color: #e1def5 !important;
+    }
+    div[data-baseweb=«select»] > div {
+        background-color: #292943;
+        border: 1px solid #7771bd;
         border-radius: 12px;
+        color: white;
     }
-
     .stButton > button {
-        background-color: #e5093f;
+        background: linear-gradient(90deg, #f05b75, #ff8067);
         color: white;
         border: none;
         border-radius: 12px;
-        padding: 12px 25px;
-        font-weight: bold;
+        min-height: 52px;
+        font-size: 17px;
+        font-weight: 800;
         width: 100%;
     }
-
     .stButton > button:hover {
-        background-color: #b80732;
+        background: linear-gradient(90deg, #ff8067, #f05b75);
         color: white;
         border: none;
     }
-
-    div[data-testid="stAlert"] {
-        background-color: #30213a;
-        border: 1px solid #e5093f;
-        border-radius: 12px;
-    }
 </style>
-""", unsafe_allow_html=True)
+«»», unsafe_allow_html=True)
 
 st.title("Movie Picker")
 st.write("Find something to watch tonight!") 
@@ -220,5 +214,11 @@ movies = {
 
 if st.button("PICK A MOVIE") :
     selected_movie = random.choice(movies[genre])
+    
+    st.didider()
+    st.subheader("YOUR MOVIE MATCH")
+
+    st.markdown(f"## {selected_movie}")
+    st.caption(f" {genre}")
     st.success(f"Your movie for tonight: {selected_movie}")
         
