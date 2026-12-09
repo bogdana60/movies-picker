@@ -118,7 +118,7 @@ movies = {
         "Lady Bird",
         "Marriage Story",
         "The Father",
-        "Beautiful Boy”,
+        "Beautiful Boy",
         "All the Bright Places",
         "The Last Song",
         "The Book Thief",
