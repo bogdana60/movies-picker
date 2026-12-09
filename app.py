@@ -215,7 +215,7 @@ movies = {
 if st.button("PICK A MOVIE") :
     selected_movie = random.choice(movies[genre])
     
-    st.didider()
+    st.divider()
     st.subheader("YOUR MOVIE MATCH")
 
     st.markdown(f"## {selected_movie}")
