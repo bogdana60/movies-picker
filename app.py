@@ -1,7 +1,7 @@
 import streamlit as st
 import random
 
-st.markdown(«»»
+st.markdown("""
 <style>
     .stApp {
         background: linear-gradient(140deg, #17182b, #29204b, #17182b);
@@ -46,7 +46,7 @@ st.markdown(«»»
         border: none;
     }
 </style>
-«»», unsafe_allow_html=True)
+""", unsafe_allow_html=True)
 
 st.title("Movie Picker")
 st.write("Find something to watch tonight!") 
